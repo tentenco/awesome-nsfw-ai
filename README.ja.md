@@ -26,6 +26,7 @@
 - [Image bases](#image-bases)
 - [Video bases](#video-bases)
 - [LoRA practice](#lora-practice)
+- [Production stacks](#production-stacks)
 - [Training](#training)
 - [ComfyUI nodes](#comfyui-nodes)
 - [Agents](#agents)
@@ -141,6 +142,22 @@ Wan 2.2 の 14B 画像から動画は、通常 high-noise と low-noise を対�
 - [JoyCaption](https://github.com/fpgaminer/joycaption) - 拡散モデルの学習用キャプション。作者はオープンで無審査と位置づける。
 - [Dataset Workstation](https://github.com/Pipe5linger/ComfyUI-Dataset-Workstation) - キャラ LoRA のポーズ行列、選別、キュレーション。公開リポジトリの既定は一般向け。
 - [Dataset Workstation の成人パック](https://civitai.red/models/3075130) - 同じプロジェクトの 18+ データ。意図的に GitHub の外。展開後に `ZIT_ENABLE_ADULT_PACK=1`。
+
+## Production stacks
+
+2026年12月に成人向け漫画と短編が実際に使っていた構成。Civitai の人気キャラカードの再録ではない。保護されたキャラの LoRA は入れない。状況 LoRA は下の底と同じ系統だけ。Illustrious 用を Anima に挿さない。
+
+Lilim Works の 2026-12-20 の量産判断は、明示コマは Hoseki Anima（遅いが安定）、つなぎは 8 ステップの Anima NSFW checkpoint、顔の固定は Anima Ref Adapter で、古い IPAdapter ではない。対照が WAI Illustrious。動きの予告は静止画が固まってから Wan 2.2。
+
+- [Hoseki LustrousMix Anima v1.0](https://civitai.com/models/941345) - Lilim が成人向け二次元漫画の量産に固定した Anima checkpoint。版とハッシュを合わせてから使う。
+- [Hoseki の Hugging Face ミラー](https://huggingface.co/LyliaEngine/hosekiLustrousmixAnima_animaV10) - コミュニティの再掲で、作者のページではない。SHA-256 を見る。ファイル名だけで判断しない。
+- [Anima 底模](https://civitai.com/models/2458426) - 系統の起点。後続の微調整と Ref Adapter は、どの版向けかを書く。
+- [Anima Ref Adapter Fast](https://civitai.com/models/3067683) - 参照画像で顔を保つ。Anima 用で、Illustrious 用ではない。
+- [Anima 1.0 ワークフロー](https://civitai.com/models/2658741) - SFW／NSFW、画像からプロンプト、turbo、拡大を含む Comfy ワークフロー。
+- [Anima Ultimate ワークフロー](https://civitai.com/models/2366583) - 別のキャラとスタイルのワークフロー。SFW と NSFW は分ける。
+- [WAI Illustrious SDXL](https://civitai.com/models/827184) - Illustrious 系の現在のコミュニティ既定。2026-12-30 の最新は v17。Lilim の 12 月対照は v14。ファイル名が同じとは思わない。
+- [WAI Illustrious 8 ステップ](https://civitai.com/models/1875254) - WAI を少ステップにしたワークフロー。ステップが変わるので CFG は作者のカードに従う。
+- [Wan 2.2 Remix 画像から動画](https://civitai.com/models/2519990) - Remix、SVI、自動プロンプトをまとめたコミュニティのワークフロー。公式の Wan 重みではない。
 
 ## Training
 

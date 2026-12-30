@@ -26,6 +26,7 @@
 - [Image bases](#image-bases)
 - [Video bases](#video-bases)
 - [LoRA practice](#lora-practice)
+- [Production stacks](#production-stacks)
 - [Training](#training)
 - [ComfyUI nodes](#comfyui-nodes)
 - [Agents](#agents)
@@ -141,6 +142,22 @@ Wan 2.2 的 14B 图生影片通常要 high-noise 与 low-noise 成对。加速 L
 - [JoyCaption](https://github.com/fpgaminer/joycaption) - 为扩散模型训练做的图像描述模型，作者定位是开放且不审查。
 - [Dataset Workstation](https://github.com/Pipe5linger/ComfyUI-Dataset-Workstation) - 角色 LoRA 的姿势矩阵、筛图与策展台。公开仓库预设是一般内容。
 - [Dataset Workstation 成人包](https://civitai.red/models/3075130) - 同一专案的 18+ 资料包，作者故意不放在 GitHub。解压后要设 `ZIT_ENABLE_ADULT_PACK=1`。
+
+## Production stacks
+
+2026 年 12 月社群实际在跑的成人向漫画与短片，不是把 Civitai 热门角色卡再列一遍。角色 LoRA 多半绑着受保护角色，这份不收。情境 LoRA 必须跟下面的底模同一家族，Illustrious 的不能插进 Anima。
+
+Lilim Works 在 2026-12-20 的量产决定是：显性格走 Hoseki Anima，慢但稳；过场格走 8 步的 Anima NSFW checkpoint；角色一致用 Anima Ref Adapter，不要用旧的 IPAdapter。对照组才是 WAI Illustrious。动态预告才接到 Wan 2.2。
+
+- [Hoseki LustrousMix Anima v1.0](https://civitai.com/models/941345) - 二次元成人漫画目前 Lilim 量产在用的 Anima checkpoint。下载前对版本与杂凑。
+- [Hoseki 的 Hugging Face 镜像](https://huggingface.co/LyliaEngine/hosekiLustrousmixAnima_animaV10) - 社群转存，不是作者本页。下载后对 SHA-256，不要只看档名。
+- [Anima 底模](https://civitai.com/models/2458426) - 家族的起点。后续微调与 Ref Adapter 都要写自己对准哪一版。
+- [Anima Ref Adapter Fast](https://civitai.com/models/3067683) - 用参考图守脸。它吃 Anima，不吃 Illustrious。
+- [Anima 1.0 工作流](https://civitai.com/models/2658741) - 含 SFW／NSFW、图生提示词、turbo 与放大的 Comfy 工作流。
+- [Anima Ultimate 工作流](https://civitai.com/models/2366583) - 另一套角色与风格工作流，SFW 与 NSFW 分开。
+- [WAI Illustrious SDXL](https://civitai.com/models/827184) - Illustrious 家族现在的社群预设 checkpoint。2026-12-30 这页最新版是 v17。Lilim 12 月的对照用的是 v14，不要假设档名还一样。
+- [WAI Illustrious 8 步工作流](https://civitai.com/models/1875254) - 把 WAI 收成少步流程。步数改了，CFG 也要跟作者卡走。
+- [Wan 2.2 Remix 图生影片工作流](https://civitai.com/models/2519990) - 社群把 Remix、SVI 与自动提示词包成的工作流。这是流程档，不是官方 Wan 权重。
 
 ## Training
 

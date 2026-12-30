@@ -26,6 +26,7 @@ Links were checked on 2026-12-30 with the GitHub API or an HTTP status. Star cou
 - [Image bases](#image-bases)
 - [Video bases](#video-bases)
 - [LoRA practice](#lora-practice)
+- [Production stacks](#production-stacks)
 - [Training](#training)
 - [ComfyUI nodes](#comfyui-nodes)
 - [Agents](#agents)
@@ -141,6 +142,22 @@ Choose the family, then collect LoRAs for that family. These are bases, not a ra
 - [JoyCaption](https://github.com/fpgaminer/joycaption) - Image captioner built for diffusion training. The author presents it as open and uncensored.
 - [Dataset Workstation](https://github.com/Pipe5linger/ComfyUI-Dataset-Workstation) - Pose matrix, culling, and curation for character LoRAs. The public repo defaults to general content.
 - [Dataset Workstation adult pack](https://civitai.red/models/3075130) - The same project's 18+ data pack, kept off GitHub on purpose. Set `ZIT_ENABLE_ADULT_PACK=1` after you unpack it.
+
+## Production stacks
+
+What adult comics and short clips were actually running in December 2026. This is not a dump of popular character cards. Those usually depict protected characters, so they stay off this list. A situational LoRA has to match the base below. An Illustrious LoRA does not go into Anima.
+
+Lilim Works' 2026-12-20 production decision: explicit panels use Hoseki Anima, slower and steadier. Transition panels use an 8-step Anima NSFW checkpoint. Character lock uses an Anima Ref Adapter, not the older IPAdapter. WAI Illustrious is the comparison checkpoint. Motion trailers go to Wan 2.2 only after the still is stable.
+
+- [Hoseki LustrousMix Anima v1.0](https://civitai.com/models/941345) - The Anima checkpoint Lilim standardized on for adult anime comic stills. Match the version and hash before you use it.
+- [Hoseki Hugging Face mirror](https://huggingface.co/LyliaEngine/hosekiLustrousmixAnima_animaV10) - A community reupload, not the author's page. Check the SHA-256. Do not trust the filename alone.
+- [Anima base](https://civitai.com/models/2458426) - The family starting point. Later finetunes and Ref Adapters must name which version they target.
+- [Anima Ref Adapter Fast](https://civitai.com/models/3067683) - Holds a face from a reference image. It expects Anima, not Illustrious.
+- [Anima 1.0 workflow](https://civitai.com/models/2658741) - A Comfy workflow with SFW and NSFW paths, image-to-prompt, turbo, and upscale.
+- [Anima Ultimate workflow](https://civitai.com/models/2366583) - Another character and style workflow, with SFW and NSFW kept separate.
+- [WAI Illustrious SDXL](https://civitai.com/models/827184) - The community default Illustrious checkpoint. The latest version on this page was v17 on 2026-12-30. Lilim's December comparison used v14. Do not assume the filename still matches.
+- [WAI Illustrious 8-step workflow](https://civitai.com/models/1875254) - A few-step WAI graph. The step count changes, so the CFG has to follow the author's card.
+- [Wan 2.2 Remix image-to-video workflow](https://civitai.com/models/2519990) - A community graph that packs Remix, SVI, and automatic prompting. It is a workflow file, not the official Wan weights.
 
 ## Training
 
