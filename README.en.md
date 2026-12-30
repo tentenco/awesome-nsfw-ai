@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/hero.jpg" alt="Late-night Tokyo anime studio: two adult VTuber-style characters, one streaming, one holding manga pages" width="880">
+  <img src="assets/hero.jpg" alt="Late-night manga studio: two adult artists inking pages, looking at the paper, not the camera" width="880">
 </p>
 
 > Adult (18+) image and video models, ComfyUI and LoRA workflows, and the agents that drive them.
@@ -286,7 +286,7 @@ Read [contributing.md](contributing.md). A new entry must be a link you just ope
 
 ## Footnotes
 
-- `assets/mark.jpg`, `assets/hero.jpg`, and `assets/pipeline.jpg` were generated on 2026-12-30 by Higgsfield CLI model `muse_image_2_0` (Muse Image 2.0). They are Japanese anime pictures of adult characters, with no nudity.
+- `assets/mark.jpg`, `assets/hero.jpg`, and `assets/pipeline.jpg` were redrawn on 2026-12-30 with Higgsfield CLI model `muse_image_2_0` (Muse Image 2.0). The look follows Lilim Works' anti-CG rule: ink line, hard cel, matte flat color, characters not looking at the camera. No nudity.
 - On 2026-12-30, `https://civitai.red/collections/14138303` returned HTTP 403, so it is not in the body.
 - Reddit titles were taken from that day's r/comfyui top-of-year listing. Scores change, so they are not printed. X status URLs were not checked one by one, so none are included.
 - `Comfy-Org/Wan_2.2_ComfyUI_Repackaged` redirects to `Comfy-Org/Wan-2.2`. The body uses the final URL.

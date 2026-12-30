@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/hero.jpg" alt="深夜の東京アニメスタジオ。成人のVTuber風キャラクターが二人。一人は配信、一人は漫画原稿" width="880">
+  <img src="assets/hero.jpg" alt="深夜の漫画スタジオ。成人の描き手が二人、原稿を見ていてカメラは見ていない" width="880">
 </p>
 
 > 成人向け（18+）の画像・動画モデル、ComfyUI / LoRA のワークフロー、そしてそれを動かす AI Agent。
@@ -286,7 +286,7 @@ Wan 2.2 の 14B 画像から動画は、通常 high-noise と low-noise を対�
 
 ## Footnotes
 
-- `assets/mark.jpg`、`assets/hero.jpg`、`assets/pipeline.jpg` は 2026-12-30 に Higgsfield CLI の `muse_image_2_0`（Muse Image 2.0）で生成した。成人キャラクターの日本アニメ絵で、裸体はない。
+- `assets/mark.jpg`、`assets/hero.jpg`、`assets/pipeline.jpg` は 2026-12-30 に Higgsfield CLI の `muse_image_2_0`（Muse Image 2.0）で描き直した。Lilim Works の脱 CG 方針に合わせ、墨線、硬いセル、マットな平塗り、視線は原稿。裸体はない。
 - 2026-12-30 時点で `https://civitai.red/collections/14138303` は HTTP 403。本文には入れていない。
 - Reddit の題は当日の r/comfyui 年間高得点一覧から取った。点数は変わるので書かない。X のステータス URL は一件ずつ確認していないので入れない。
 - `Comfy-Org/Wan_2.2_ComfyUI_Repackaged` は `Comfy-Org/Wan-2.2` へ転送される。本文は転送後の URL。

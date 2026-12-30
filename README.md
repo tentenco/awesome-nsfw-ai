@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/hero.jpg" alt="深夜的東京動畫工作室：兩位成年 VTuber 風格的角色，一邊直播一邊整理漫畫原稿" width="880">
+  <img src="assets/hero.jpg" alt="深夜漫畫工作室：兩位成年畫師在燈下描線，視線落在稿紙上" width="880">
 </p>
 
 > 成人向（18+）圖像與影片生成的模型、ComfyUI / LoRA 工作流，以及能驅動它們的 AI Agent。
@@ -286,7 +286,7 @@ Wan 2.2 的 14B 圖生影片通常要 high-noise 與 low-noise 成對。加速 L
 
 ## Footnotes
 
-- 頁首的 `assets/mark.jpg`、`assets/hero.jpg`、`assets/pipeline.jpg` 由 Higgsfield CLI 的 `muse_image_2_0`（Muse Image 2.0）在 2026-12-30 生成。畫面是成年角色的日本動漫畫面，沒有裸露。
+- 頁首的 `assets/mark.jpg`、`assets/hero.jpg`、`assets/pipeline.jpg` 由 Higgsfield CLI 的 `muse_image_2_0`（Muse Image 2.0）在 2026-12-30 重繪。畫風對齊 Lilim Works 去 CG 感的做法：墨線、硬邊賽璐璐、霧面平塗、角色不看鏡頭。沒有裸露。
 - 2026-12-30 檢查時，`https://civitai.red/collections/14138303` 回 HTTP 403，因此沒有放進正文。
 - Reddit 條目的標題取自當天的 r/comfyui 年度高分列表。單則貼文的分數會變，所以不寫點數。X 的狀態連結沒有逐條核對，因此不收。
 - `Comfy-Org/Wan_2.2_ComfyUI_Repackaged` 會轉到 `Comfy-Org/Wan-2.2`，正文用轉址後的連結。
