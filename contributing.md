@@ -23,3 +23,5 @@
 ```
 
 說明用句號收尾。名稱用專案自己的大小寫，例如 ComfyUI、LoRA、Wan 2.2、LTX-2。
+
+同一條改動要一起更新 `README.md`、`README.en.md`、`README.zh-CN.md`、`README.ja.md`。不要只改一種語言。

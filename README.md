@@ -1,11 +1,21 @@
 # Awesome NSFW AI
 
+[繁體中文](README.md) · [English](README.en.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+<p align="center">
+  <img src="assets/mark.jpg" alt="AWESOME NSFW AI" width="280">
+</p>
+
+<p align="center">
+  <img src="assets/hero.jpg" alt="黑底螢光油墨的地下手冊：訊號、雜訊、接線與 LOCAL ONLY 貼紙" width="880">
+</p>
 
 > 成人向（18+）圖像與影片生成的模型、ComfyUI / LoRA 工作流，以及能驅動它們的 AI Agent。
 > 本清單不托管權重，只做策展。不收錄未成年人、非自願的真人，也不寫如何繞過商用 API 的過濾器。
 
-連結在 2026-12-30 用 GitHub API 或 HTTP 狀態核對過。星數會變，所以不寫進條目。
+連結在 2026-12-30 用 GitHub API 或 HTTP 狀態核對過。星數會變，所以不寫進條目。頁首三張圖是同一天用 Higgsfield CLI 的 Muse Image 2.0 生成的印刷物，不是範例成片。
 
 ## Contents
 
@@ -23,6 +33,8 @@
 - [Story agents](#story-agents)
 - [License and limits](#license-and-limits)
 - [Communities](#communities)
+- [Reading](#reading)
+- [Discussions](#discussions)
 - [Related lists](#related-lists)
 - [Do not start here](#do-not-start-here)
 
@@ -35,6 +47,10 @@ Wan 2.2 的 14B 圖生影片通常要 high-noise 與 low-noise 成對。加速 L
 本機 ComfyUI 是這份清單的主路徑。瀏覽器站點適合翻作品與 LoRA；付費工作室適合運鏡參考，多數不是無審查引擎。
 
 ## Choose a pipeline
+
+<p align="center">
+  <img src="assets/pipeline.jpg" alt="三格教學卡：STILL、MOTION、AGENT" width="880">
+</p>
 
 - 二次元遊戲靜幀：ComfyUI + Illustrious 或 NoobAI 家族的 checkpoint，提示詞用 booru 標籤。LoRA 必須標明同一個基底。
 - 自然語言、寫實或要商用授權：先看 [Chroma1-HD](https://huggingface.co/lodestones/Chroma1-HD)（Apache-2.0）。Qwen-Image 與 Z-Image 走另一套權重與 LoRA。
@@ -165,6 +181,11 @@ Wan 2.2 的 14B 圖生影片通常要 high-noise 與 low-noise 成對。加速 L
 - [Google Colab CLI](https://github.com/googlecolab/google-colab-cli) - 官方 CLI，用來操作 Colab runtime。適合把重的出圖丟到雲端 GPU，再把檔案拉回本機。
 - [Hugging Face Hub CLI](https://github.com/huggingface/huggingface_hub) - 下載、上傳與管理權重的官方客戶端。
 - [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) - 任何 LLM 控制 Blender。遊戲資產要進 3D 時用，跟擴散模型無關。
+- [LTX Director](https://github.com/WhatDreamsCost/WhatDreamsCost-ComfyUI) - ComfyUI 裡的 LTX 時間軸編輯器，涵蓋圖生影片、文生影片、首尾幀與聲音。2026 年 r/comfyui 的高分討論指向這支開放剪輯工具。
+- [FreeField](https://github.com/neuregex/freefield) - 用開放權重在 ComfyUI 上重做一層 Higgsfield 式的圖像、影片與聲音應用。MIT。它換的是介面，不是審查政策；成片仍看你載入的權重。
+- [ComfyUI-freefield](https://github.com/neuregex/ComfyUI-freefield) - 同一作者的 ComfyUI 節點。倉庫沒有自述，當 FreeField 的配套，不要單獨當成教學。
+- [Open Higgsfield skills](https://github.com/mojomast/open-higgsfield-skills) - 給 Agent 的開放權重影片技能，涵蓋 LTX、Flux Klein、Qwen、Wan。
+- [RS MultiCharacter Sampler](https://github.com/raspie10032/ComfyUI_RS_MultiCharacter_Sampler) - 讓多個角色 LoRA 在同一張圖裡分開取樣，減少互相染色。Civitai 上 2026-12-19 的實測文是搭配閱讀。
 
 ## Hosted studios
 
@@ -207,6 +228,35 @@ Wan 2.2 的 14B 圖生影片通常要 high-noise 與 low-noise 成對。加速 L
 - [r/SillyTavernAI](https://www.reddit.com/r/SillyTavernAI/) - 角色卡、後端與取樣參數。
 - [Civitai articles](https://civitai.com/articles) - 中長篇教學比 Reddit 串更適合當操作起點。
 
+## Reading
+
+經典論文與 2026 年仍值得整篇讀的教學。操作細節以文章當時的模型卡為準，權重檔名一季就會換。
+
+- [Illustrious 論文](https://arxiv.org/abs/2409.19946) - Onoma AI 對這顆二次元基底怎麼訓練的說明。2024 年發表，仍是這個家族的源頭文件，不是現在 Civitai 上那顆微調的說明書。
+- [ComfyUI 第一張圖](https://docs.comfy.org/get_started/first_generation) - 官方從空白畫布接出文生圖。先做一次，再打開別人的巨型工作流。
+- [ComfyUI 基礎課（2026）](https://comfy.org/learning/basics/) - 官方的節點、LoRA、ControlNet、重繪與圖生影片短課。
+- [Wan 2.2 ComfyUI 教學](https://docs.comfy.org/tutorials/video/wan/wan2_2) - 開放影片家族的官方起點。Apache-2.0 的說法寫在這頁。
+- [本機 ComfyUI，2026-12 現況](https://civitai.com/articles/42308) - JustPassingThrough，2026-12-25。用顯存而非型號年份決定你該跑哪一類模型。
+- [MiniMax H3 用法](https://civitai.com/articles/40487) - Darksidewalker，2026-12-03。開放權重、原生聲音、該下哪個剪枝檔、以及不要用 GGUF 的理由。
+- [MOSS-Image 提示詞](https://civitai.com/articles/41650) - Digital Pastel，2026-12-18。把畫面拆成 summary 與 items，避免多個角色互相染色。
+- [一張圖裡的多個角色 LoRA](https://civitai.com/articles/41312) - tosermepls，2026-12-19。搭配 RS MultiCharacter Sampler，作者實測的是 Anima。
+- [Blockshot 0.7.0](https://civitai.com/articles/40496) - Stable_Yogi，2026-12-04。從劇本切成短劇鏡頭的桌面工具。這是產品文，不是開放權重說明。
+
+## Discussions
+
+2026-12-30 從 r/comfyui 的年度高分列表讀到的討論，不是全文背書。X 的單則貼文這次沒有逐條打開，所以不收狀態連結。
+
+- [MiniMax H3 在 3090 上的第一個鏡頭](https://www.reddit.com/r/comfyui/comments/1xf5r4l/my_first_scene_created_with_minimax_h3_in_comfyui/) - 2026-10-25。開放權重有聲影片開始被拿來做完整場景。
+- [同一角色的 1,750 支影片](https://www.reddit.com/r/comfyui/comments/1yvznil/i_spent_a_month_generating_1750_videos_of_the/) - 2026-12-28。一個月、一張 4080，討論的是角色一致性而不是單張圖。
+- [6GB 顯存的 H3 長片教學](https://www.reddit.com/r/comfyui/comments/1wo2dsg/comfyui_tutorial_minimax_h3_long_video_40_seconds/) - 2026-09-23。低顯存能不能跑，看這類實測，不要看模型卡上的行銷解析度。
+- [H3 角色替換](https://www.reddit.com/r/comfyui/comments/1xbljy9/character_swap_minimax_h3_referencetovideo_lora/) - 2026-10-21。參考影片加 LoRA 的換角路線。
+- [MOSS-Image-SFT 四步](https://www.reddit.com/r/comfyui/comments/1x8tsgo/the_greatest_model_ever_mossimagesft_at_4_steps/) - 2026-10-18。蒸餾步數成為圖像模型的預設爭論。
+- [Krea 2 身份編輯 LoRA](https://www.reddit.com/r/comfyui/comments/1v7sdez/it_turns_out_that_krea_2_identity_edit_lora_can/) - 2026-07-27。身份編輯不只是風格 LoRA。
+- [LTX Director](https://www.reddit.com/r/comfyui/comments/1tczzpz/ltx_director_an_allinone_timeline_editor_i2v_t2v/) - 2026-05-14。把 LTX 收成時間軸，而不是一張靜幀接一支影片。
+- [8GB 的 LTX-2.3 Union Control LoRA](https://www.reddit.com/r/comfyui/comments/1tw6zsc/ltx23_union_control_lora_8gb_vram/) - 2026-06-03。控制與顯存同時被拿出來討論。
+- [Claude Code 直接改 ComfyUI 圖](https://www.reddit.com/r/comfyui/comments/1r6cc8b/claude_code_can_now_see_and_edit_your_comfyui/) - 2026-02-16。Agent 進工作流的早期高分串。
+- [FreeField：用 ComfyUI 重做 Higgsfield](https://www.reddit.com/r/comfyui/comments/1xh73t4/freefield_higgsfield_rebuilt_on_comfyui_117_apps/) - 2026-10-27。托管工作室的開源對照，權重仍須自備。
+
 ## Related lists
 
 - [Awesome LTX-2](https://github.com/wildminder/awesome-ltx2) - 只收 LTX-2。
@@ -227,6 +277,8 @@ Wan 2.2 的 14B 圖生影片通常要 high-noise 與 low-noise 成對。加速 L
 
 ## Footnotes
 
+- 頁首的 `assets/mark.jpg`、`assets/hero.jpg`、`assets/pipeline.jpg` 由 Higgsfield CLI 的 `muse_image_2_0`（Muse Image 2.0）在 2026-12-30 生成。畫面是印刷與接線，沒有人物。
 - 2026-12-30 檢查時，`https://civitai.red/collections/14138303` 回 HTTP 403，因此沒有放進正文。
+- Reddit 條目的標題取自當天的 r/comfyui 年度高分列表。單則貼文的分數會變，所以不寫點數。X 的狀態連結沒有逐條核對，因此不收。
 - `Comfy-Org/Wan_2.2_ComfyUI_Repackaged` 會轉到 `Comfy-Org/Wan-2.2`，正文用轉址後的連結。
 - 搜尋引擎索引裡有些「awesome NSFW」倉庫實際回 GitHub 404。本清單不收錄打不開的條目。
