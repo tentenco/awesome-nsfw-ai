@@ -9,13 +9,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/hero.jpg" alt="黒紙に蛍光インクの地下マニュアル。信号、雑音、配線、LOCAL ONLY のシール" width="880">
+  <img src="assets/hero.jpg" alt="深夜の東京アニメスタジオ。成人のVTuber風キャラクターが二人。一人は配信、一人は漫画原稿" width="880">
 </p>
 
 > 成人向け（18+）の画像・動画モデル、ComfyUI / LoRA のワークフロー、そしてそれを動かす AI Agent。
 > 重みは置かない。未成年、同意のない実在人物、ホスティングサービスのフィルタを回避する手順は収録しない。
 
-リンクは 2026-12-30 に GitHub API または HTTP ステータスで確認した。星数はすぐ古くなるので書いていない。冒頭の3枚は同日、Higgsfield CLI の Muse Image 2.0 で作った印刷物で、作例ではない。
+リンクは 2026-12-30 に GitHub API または HTTP ステータスで確認した。星数はすぐ古くなるので書いていない。冒頭の3枚は同日、Higgsfield CLI の Muse Image 2.0 で作った日本のアニメ絵で、作例ではない。
 
 ## Contents
 
@@ -37,6 +37,7 @@
 - [Discussions](#discussions)
 - [Related lists](#related-lists)
 - [Do not start here](#do-not-start-here)
+- [Credits](#credits)
 
 ## Start here
 
@@ -271,13 +272,21 @@ Wan 2.2 の 14B 画像から動画は、通常 high-noise と low-noise を対�
 - [Heretic](https://github.com/p-e-w/heretic) - アーカイブ済み。新しい作業は [Oathburn](https://github.com/Oathbreaker-AI/oathburn)。
 - [Awesome Stable Diffusion models（2022）](https://github.com/IntelligenXia/Awesome_stable_Diffusion_models) - 初期の NSFW リンクリスト。今の底モデルを表さない。
 
+## Credits
+
+- [Lilim Works（リリム・ワークス）](https://www.lilimworks.com/) - このリストの協力会社。日本の成人向けゲームを、翻訳・発行・選評として海外のプレイヤーへ届ける。
+- [ハニーティント](https://x.com/honeytint_art) - リストの維持と執筆。元アニメ制作で、今は AI と手描きで漫画と個人ゲームを作る。本人の表記どおり成人向け。18歳未満は見ない。
+  - [X](https://x.com/honeytint_art)
+  - [Threads](https://www.threads.com/@honeytint_art)
+  - [Instagram](https://www.instagram.com/honeytint_art/)
+
 ## Contributing
 
 [contributing.md](contributing.md) を読む。新しい項目は、自分で開いたリンクであり、どの底の系統かを書く。
 
 ## Footnotes
 
-- `assets/mark.jpg`、`assets/hero.jpg`、`assets/pipeline.jpg` は 2026-12-30 に Higgsfield CLI の `muse_image_2_0`（Muse Image 2.0）で生成した。印刷と配線であり、人物はいない。
+- `assets/mark.jpg`、`assets/hero.jpg`、`assets/pipeline.jpg` は 2026-12-30 に Higgsfield CLI の `muse_image_2_0`（Muse Image 2.0）で生成した。成人キャラクターの日本アニメ絵で、裸体はない。
 - 2026-12-30 時点で `https://civitai.red/collections/14138303` は HTTP 403。本文には入れていない。
 - Reddit の題は当日の r/comfyui 年間高得点一覧から取った。点数は変わるので書かない。X のステータス URL は一件ずつ確認していないので入れない。
 - `Comfy-Org/Wan_2.2_ComfyUI_Repackaged` は `Comfy-Org/Wan-2.2` へ転送される。本文は転送後の URL。

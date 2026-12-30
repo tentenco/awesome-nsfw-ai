@@ -9,13 +9,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/hero.jpg" alt="黑底螢光油墨的地下手冊：訊號、雜訊、接線與 LOCAL ONLY 貼紙" width="880">
+  <img src="assets/hero.jpg" alt="深夜的東京動畫工作室：兩位成年 VTuber 風格的角色，一邊直播一邊整理漫畫原稿" width="880">
 </p>
 
 > 成人向（18+）圖像與影片生成的模型、ComfyUI / LoRA 工作流，以及能驅動它們的 AI Agent。
 > 本清單不托管權重，只做策展。不收錄未成年人、非自願的真人，也不寫如何繞過商用 API 的過濾器。
 
-連結在 2026-12-30 用 GitHub API 或 HTTP 狀態核對過。星數會變，所以不寫進條目。頁首三張圖是同一天用 Higgsfield CLI 的 Muse Image 2.0 生成的印刷物，不是範例成片。
+連結在 2026-12-30 用 GitHub API 或 HTTP 狀態核對過。星數會變，所以不寫進條目。頁首三張圖是同一天用 Higgsfield CLI 的 Muse Image 2.0 生成的日本動漫畫面，不是範例成片。
 
 ## Contents
 
@@ -37,6 +37,7 @@
 - [Discussions](#discussions)
 - [Related lists](#related-lists)
 - [Do not start here](#do-not-start-here)
+- [Credits](#credits)
 
 ## Start here
 
@@ -271,13 +272,21 @@ Wan 2.2 的 14B 圖生影片通常要 high-noise 與 low-noise 成對。加速 L
 - [Heretic](https://github.com/p-e-w/heretic) - 已封存。新的工作改看 [Oathburn](https://github.com/Oathbreaker-AI/oathburn)。
 - [Awesome Stable Diffusion models（2022）](https://github.com/IntelligenXia/Awesome_stable_Diffusion_models) - 早期 NSFW 連結清單，不能代表現在的底模。
 
+## Credits
+
+- [Lilim Works（リリム・ワークス）](https://www.lilimworks.com/) - 這個清單的協力公司。做的是把日本成人向遊戲交給海外玩家：翻譯、發行與選評。
+- [ハニーティント](https://x.com/honeytint_art) - 清單的維護與寫作。原動畫製作現場，現在以 AI 與手繪做漫畫和個人遊戲。本人標明作品含成人向，未滿 18 歲不要看。
+  - [X](https://x.com/honeytint_art)
+  - [Threads](https://www.threads.com/@honeytint_art)
+  - [Instagram](https://www.instagram.com/honeytint_art/)
+
 ## Contributing
 
 讀 [contributing.md](contributing.md)。新條目要是你打得開的連結，並說明它屬於哪個底模家族。
 
 ## Footnotes
 
-- 頁首的 `assets/mark.jpg`、`assets/hero.jpg`、`assets/pipeline.jpg` 由 Higgsfield CLI 的 `muse_image_2_0`（Muse Image 2.0）在 2026-12-30 生成。畫面是印刷與接線，沒有人物。
+- 頁首的 `assets/mark.jpg`、`assets/hero.jpg`、`assets/pipeline.jpg` 由 Higgsfield CLI 的 `muse_image_2_0`（Muse Image 2.0）在 2026-12-30 生成。畫面是成年角色的日本動漫畫面，沒有裸露。
 - 2026-12-30 檢查時，`https://civitai.red/collections/14138303` 回 HTTP 403，因此沒有放進正文。
 - Reddit 條目的標題取自當天的 r/comfyui 年度高分列表。單則貼文的分數會變，所以不寫點數。X 的狀態連結沒有逐條核對，因此不收。
 - `Comfy-Org/Wan_2.2_ComfyUI_Repackaged` 會轉到 `Comfy-Org/Wan-2.2`，正文用轉址後的連結。

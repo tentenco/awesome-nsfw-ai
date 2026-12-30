@@ -9,13 +9,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/hero.jpg" alt="Black-paper field manual in fluorescent ink: signal, noise, cables, and a LOCAL ONLY sticker" width="880">
+  <img src="assets/hero.jpg" alt="Late-night Tokyo anime studio: two adult VTuber-style characters, one streaming, one holding manga pages" width="880">
 </p>
 
 > Adult (18+) image and video models, ComfyUI and LoRA workflows, and the agents that drive them.
 > This list hosts no weights. It excludes minors, non-consensual real people, and any steps for bypassing a hosted service's filter.
 
-Links were checked on 2026-12-30 with the GitHub API or an HTTP status. Star counts are omitted because they go stale. The three pictures are print graphics made that day with Higgsfield CLI and Muse Image 2.0. They are not sample outputs.
+Links were checked on 2026-12-30 with the GitHub API or an HTTP status. Star counts are omitted because they go stale. The three pictures are Japanese anime illustrations made that day with Higgsfield CLI and Muse Image 2.0. They are not sample outputs.
 
 ## Contents
 
@@ -37,6 +37,7 @@ Links were checked on 2026-12-30 with the GitHub API or an HTTP status. Star cou
 - [Discussions](#discussions)
 - [Related lists](#related-lists)
 - [Do not start here](#do-not-start-here)
+- [Credits](#credits)
 
 ## Start here
 
@@ -271,13 +272,21 @@ Threads read from r/comfyui's top-of-year listing on 2026-12-30. A listing is no
 - [Heretic](https://github.com/p-e-w/heretic) - Archived. New work is [Oathburn](https://github.com/Oathbreaker-AI/oathburn).
 - [Awesome Stable Diffusion models (2022)](https://github.com/IntelligenXia/Awesome_stable_Diffusion_models) - An early NSFW link list. It does not describe current bases.
 
+## Credits
+
+- [Lilim Works（リリム・ワークス）](https://www.lilimworks.com/) - Collaborating studio. It carries Japanese adult games to players overseas: translation, publishing, and reviews.
+- [ハニーティント](https://x.com/honeytint_art) - Maintains and writes this list. Former anime production, now making manga and personal games with AI and drawing. Their own work is marked 18+.
+  - [X](https://x.com/honeytint_art)
+  - [Threads](https://www.threads.com/@honeytint_art)
+  - [Instagram](https://www.instagram.com/honeytint_art/)
+
 ## Contributing
 
 Read [contributing.md](contributing.md). A new entry must be a link you just opened, and it must name the base-model family.
 
 ## Footnotes
 
-- `assets/mark.jpg`, `assets/hero.jpg`, and `assets/pipeline.jpg` were generated on 2026-12-30 by Higgsfield CLI model `muse_image_2_0` (Muse Image 2.0). They show print and wiring, not people.
+- `assets/mark.jpg`, `assets/hero.jpg`, and `assets/pipeline.jpg` were generated on 2026-12-30 by Higgsfield CLI model `muse_image_2_0` (Muse Image 2.0). They are Japanese anime pictures of adult characters, with no nudity.
 - On 2026-12-30, `https://civitai.red/collections/14138303` returned HTTP 403, so it is not in the body.
 - Reddit titles were taken from that day's r/comfyui top-of-year listing. Scores change, so they are not printed. X status URLs were not checked one by one, so none are included.
 - `Comfy-Org/Wan_2.2_ComfyUI_Repackaged` redirects to `Comfy-Org/Wan-2.2`. The body uses the final URL.
