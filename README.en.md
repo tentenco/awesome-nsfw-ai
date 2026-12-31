@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/hero.jpg" alt="Doujin cover spacing: an adult character on the left, empty title field on the right" width="880">
+  <img src="assets/hero.jpg" alt="Magenta and charcoal bar key visual: an adult horned bartender on the left, title space on the right" width="880">
 </p>
 
 > Adult (18+) image and video models, ComfyUI and LoRA workflows, and the agents that drive them.
@@ -61,7 +61,7 @@ Local ComfyUI is the main path. Browser sites are for browsing work and LoRAs. P
 ## Choose a pipeline
 
 <p align="center">
-  <img src="assets/pipeline.jpg" alt="Volume-cover mood: most of the frame is dusk sky, the figure is small" width="880">
+  <img src="assets/pipeline.jpg" alt="From the customer's side of the bar: one pink shot in front, the same bartender across the counter" width="880">
 </p>
 
 - Anime game stills: ComfyUI plus an Illustrious or NoobAI checkpoint, with booru tags. The LoRA must name that same base.
@@ -313,7 +313,7 @@ Read [contributing.md](contributing.md). A new entry must be a link you just ope
 
 ## Footnotes
 
-- `assets/mark.jpg`, `assets/hero.jpg`, and `assets/pipeline.jpg` were redrawn on 2026-12-31 after looking at doujin cover posts on X: the figure sits to one side and the rest is title space. They are not diagrams of the text. The characters are adults, and nothing is nude.
+- The three pictures were redrawn on 2026-12-31 from 飴日和 (@anbiyori)'s bar key visual: magenta, charcoal, heavy ink, glowing arched windows. They are not diagrams, and they have no game UI. The character is an adult bartender, clothed.
 - On 2026-12-30, `https://civitai.red/collections/14138303` returned HTTP 403, so it is not in the body.
 - Reddit titles were taken from that day's r/comfyui top-of-year listing. Scores change, so they are not printed. X status URLs were not checked one by one, so none are included.
 - `Comfy-Org/Wan_2.2_ComfyUI_Repackaged` redirects to `Comfy-Org/Wan-2.2`. The body uses the final URL.

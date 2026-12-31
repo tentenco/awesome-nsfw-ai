@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/hero.jpg" alt="同人誌の表紙。成人の人物は左、右はタイトルの余白" width="880">
+  <img src="assets/hero.jpg" alt="マゼンタとチャコールのバー。角のある成人のバーテンダーが左、右はタイトル余白" width="880">
 </p>
 
 > 成人向け（18+）の画像・動画モデル、ComfyUI / LoRA のワークフロー、そしてそれを動かす AI Agent。
@@ -61,7 +61,7 @@ Wan 2.2 の 14B 画像から動画は、通常 high-noise と low-noise を対�
 ## Choose a pipeline
 
 <p align="center">
-  <img src="assets/pipeline.jpg" alt="単行本の表紙の空気。空が大きく、人物は小さい" width="880">
+  <img src="assets/pipeline.jpg" alt="客席から。手前にピンクのショット、向かいに同じバーテンダー" width="880">
 </p>
 
 - 二次元ゲームの静止画: ComfyUI に Illustrious か NoobAI 系の checkpoint。プロンプトは booru タグ。LoRA はその同じ底を名指ししていること。
@@ -313,7 +313,7 @@ Lilim Works の 2026-12-20 の量産判断は、明示コマは Hoseki Anima（�
 
 ## Footnotes
 
-- `assets/mark.jpg`、`assets/hero.jpg`、`assets/pipeline.jpg` は 2026-12-31 に、X の同人誌表紙の構図で描き直した。人物は端、残りはタイトルの余白。本文の図解ではない。成人で、裸体はない。
+- 冒頭の3枚は 2026-12-31 に、飴日和（@anbiyori）のバービジュアルから描き直した。マゼンタ、チャコール、太い墨、光るアーチ窓。本文の図解ではなく、ゲーム UI もない。成人のバーテンダーで、服を着ている。
 - 2026-12-30 時点で `https://civitai.red/collections/14138303` は HTTP 403。本文には入れていない。
 - Reddit の題は当日の r/comfyui 年間高得点一覧から取った。点数は変わるので書かない。X のステータス URL は一件ずつ確認していないので入れない。
 - `Comfy-Org/Wan_2.2_ComfyUI_Repackaged` は `Comfy-Org/Wan-2.2` へ転送される。本文は転送後の URL。

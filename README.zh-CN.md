@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/hero.jpg" alt="同人志封面的留白：一位成年角色靠在左侧，右边是标题的空位" width="880">
+  <img src="assets/hero.jpg" alt="洋红与炭灰的酒吧主视觉：有角的成年调酒师靠在左边，右边留给标题" width="880">
 </p>
 
 > 成人向（18+）图像与影片生成的模型、ComfyUI / LoRA 工作流，以及能驱动它们的 AI Agent。
@@ -61,7 +61,7 @@ Wan 2.2 的 14B 图生影片通常要 high-noise 与 low-noise 成对。加速 L
 ## Choose a pipeline
 
 <p align="center">
-  <img src="assets/pipeline.jpg" alt="单行本封面的气氛：黄昏的天空占了大部分，人物很小" width="880">
+  <img src="assets/pipeline.jpg" alt="从吧台这侧看过去：前景一只粉红 shot，对面是同一位调酒师" width="880">
 </p>
 
 - 二次元游戏静帧：ComfyUI + Illustrious 或 NoobAI 家族的 checkpoint，提示词用 booru 标签。LoRA 必须标明同一个基底。
@@ -313,7 +313,7 @@ Lilim Works 在 2026-12-20 的量产决定是：显性格走 Hoseki Anima，慢�
 
 ## Footnotes
 
-- 页首的 `assets/mark.jpg`、`assets/hero.jpg`、`assets/pipeline.jpg` 在 2026-12-31 依 X 上同人志表纸的构图重画：人物偏一边，留一块标题空位。不是内文的图解。画面是成年角色，没有裸露。
+- 页首三张图在 2026-12-31 依飴日和（@anbiyori）的酒吧主视觉重画：洋红、炭灰、粗墨线、发光的拱窗。不是内文图解，也没有游戏界面。角色是成年调酒师，有穿衣服。
 - 2026-12-30 检查时，`https://civitai.red/collections/14138303` 回 HTTP 403，因此没有放进正文。
 - Reddit 条目的标题取自当天的 r/comfyui 年度高分列表。单则贴文的分数会变，所以不写点数。X 的状态连结没有逐条核对，因此不收。
 - `Comfy-Org/Wan_2.2_ComfyUI_Repackaged` 会转到 `Comfy-Org/Wan-2.2`，正文用转址后的连结。
