@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/hero.jpg" alt="Rainy night ferry: an adult traveler with a short black bob at the rail, indigo sea" width="880">
+  <img src="assets/hero.jpg" alt="Modern anime commercial banner: pale blue field, an adult in a black suit standing on the right" width="880">
 </p>
 
 > Adult (18+) image and video models, ComfyUI and LoRA workflows, and the agents that drive them.
@@ -61,7 +61,7 @@ Local ComfyUI is the main path. Browser sites are for browsing work and LoRAs. P
 ## Choose a pipeline
 
 <p align="center">
-  <img src="assets/pipeline.jpg" alt="Seaside pavilion and a swing: large sky, a small figure, one coral umbrella" width="880">
+  <img src="assets/pipeline.jpg" alt="Simple commercial banner: mostly empty space, an adult in a long coat walking through" width="880">
 </p>
 
 - Anime game stills: ComfyUI plus an Illustrious or NoobAI checkpoint, with booru tags. The LoRA must name that same base.
@@ -313,7 +313,7 @@ Read [contributing.md](contributing.md). A new entry must be a link you just ope
 
 ## Footnotes
 
-- The three pictures were redrawn on 2026-12-31. An original painting by 飴日和 was uploaded to Muse Image 2 as a style reference only. The scenes are new: a rainy ferry, a silver-haired room, a seaside swing. Not the original character. The people are adults, and they are clothed.
+- The three pictures were redrawn on 2026-12-31 as simple modern Japanese animation commercial banners: flat color, a large figure, an empty background. The reference image supplied the rendering only. The scenes are new, not the original character. The people are adults, and they are clothed.
 - On 2026-12-30, `https://civitai.red/collections/14138303` returned HTTP 403, so it is not in the body.
 - Reddit titles were taken from that day's r/comfyui top-of-year listing. Scores change, so they are not printed. X status URLs were not checked one by one, so none are included.
 - `Comfy-Org/Wan_2.2_ComfyUI_Repackaged` redirects to `Comfy-Org/Wan-2.2`. The body uses the final URL.

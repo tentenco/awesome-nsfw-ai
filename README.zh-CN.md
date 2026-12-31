@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/hero.jpg" alt="雨夜渡轮甲板：短黑发的成年旅人靠着栏杆，海是深靛色" width="880">
+  <img src="assets/hero.jpg" alt="现代动画广告横幅：浅蓝色底，成年角色穿黑西装站在右边" width="880">
 </p>
 
 > 成人向（18+）图像与影片生成的模型、ComfyUI / LoRA 工作流，以及能驱动它们的 AI Agent。
@@ -61,7 +61,7 @@ Wan 2.2 的 14B 图生影片通常要 high-noise 与 low-noise 成对。加速 L
 ## Choose a pipeline
 
 <p align="center">
-  <img src="assets/pipeline.jpg" alt="海边凉亭与秋千：天空很大，人很小，一把珊瑚色的伞" width="880">
+  <img src="assets/pipeline.jpg" alt="简洁的商业横幅：大部分留白，成年角色穿长大衣走过" width="880">
 </p>
 
 - 二次元游戏静帧：ComfyUI + Illustrious 或 NoobAI 家族的 checkpoint，提示词用 booru 标签。LoRA 必须标明同一个基底。
@@ -313,7 +313,7 @@ Lilim Works 在 2026-12-20 的量产决定是：显性格走 Hoseki Anima，慢�
 
 ## Footnotes
 
-- 页首三张图在 2026-12-31 重画。飴日和的原画被当成 Muse Image 2 的参考图，只取笔触和冷色。场景是新的：雨夜渡轮、银发房间、海边秋千。不是原作角色。人物是成年人，有穿衣服。
+- 页首三张图在 2026-12-31 重画成现代日本动画的广告横幅：画面简单、平涂、人物大、背景干净。参考图只提供画风。场景是新的，不是原作角色。人物是成年人，有穿衣服。
 - 2026-12-30 检查时，`https://civitai.red/collections/14138303` 回 HTTP 403，因此没有放进正文。
 - Reddit 条目的标题取自当天的 r/comfyui 年度高分列表。单则贴文的分数会变，所以不写点数。X 的状态连结没有逐条核对，因此不收。
 - `Comfy-Org/Wan_2.2_ComfyUI_Repackaged` 会转到 `Comfy-Org/Wan-2.2`，正文用转址后的连结。
