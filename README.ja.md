@@ -9,13 +9,23 @@
 </p>
 
 <p align="center">
-  <img src="assets/hero.jpg" alt="深夜の漫画スタジオ。成人の描き手が二人、原稿を見ていてカメラは見ていない" width="880">
+  <img src="assets/hero.jpg" alt="同人誌の表紙。成人の人物は左、右はタイトルの余白" width="880">
 </p>
 
 > 成人向け（18+）の画像・動画モデル、ComfyUI / LoRA のワークフロー、そしてそれを動かす AI Agent。
 > 重みは置かない。未成年、同意のない実在人物、ホスティングサービスのフィルタを回避する手順は収録しない。
 
 リンクは 2026-12-30 に GitHub API または HTTP ステータスで確認した。星数はすぐ古くなるので書いていない。冒頭の3枚は同日、Higgsfield CLI の Muse Image 2.0 で作った日本のアニメ絵で、作例ではない。
+
+
+## 選び方
+
+| 層 | 役割 | 入口 |
+| --- | --- | --- |
+| **拠点** | 重みとワークフローを探す | Civitai、Hugging Face、PixAI |
+| **底** | LoRA が合わなければならない系統 | Anima、Illustrious、Wan、LTX |
+| **LoRA** | 同じ系統だけ。加速 LoRA はステップが変わる | Ref Adapter、Lightning、DMD |
+| **Agent** | ローカルの ComfyUI を呼ぶ | comfy-mcp、recipe kit |
 
 ## Contents
 
@@ -51,7 +61,7 @@ Wan 2.2 の 14B 画像から動画は、通常 high-noise と low-noise を対�
 ## Choose a pipeline
 
 <p align="center">
-  <img src="assets/pipeline.jpg" alt="3コマのカード。STILL、MOTION、AGENT" width="880">
+  <img src="assets/pipeline.jpg" alt="単行本の表紙の空気。空が大きく、人物は小さい" width="880">
 </p>
 
 - 二次元ゲームの静止画: ComfyUI に Illustrious か NoobAI 系の checkpoint。プロンプトは booru タグ。LoRA はその同じ底を名指ししていること。
@@ -78,17 +88,17 @@ Wan 2.2 の 14B 画像から動画は、通常 high-noise と low-noise を対�
 
 ## Local engines
 
-- [ComfyUI](https://github.com/Comfy-Org/ComfyUI) - ノード式の拡散バックエンド。このリストの既定エンジン。GPL-3.0。
-- [ComfyUI Manager](https://github.com/Comfy-Org/ComfyUI-Manager) - カスタムノードの導入、無効化、更新。
-- [Comfy Desktop](https://github.com/Comfy-Org/Comfy-Desktop) - 公式デスクトップ。古い `Comfy-Org/desktop` はアーカイブ済み。
-- [Workflow templates](https://github.com/Comfy-Org/workflow_templates) - 公式テンプレート。Wan 2.2 のテキスト、画像、最初と最後のフレームを含む。
-- [Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) - SDXL 系を素早く出す WebUI として今も使える。
-- [SD.Next](https://github.com/vladmandic/sdnext) - 画像と動画をまとめた別の WebUI。
-- [InvokeAI](https://github.com/invoke-ai/InvokeAI) - 制作者向けのローカル作業場。Apache-2.0。
-- [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) - 純粋な C/C++ 推論。SD、Flux、Wan、Qwen-Image、Z-Image。低 VRAM や、Python 一式を避けたいとき。
-- [FramePack](https://github.com/lllyasviel/FramePack) - 長い動画を分割し、一般向け GPU で回す方法。
-- [Locally Uncensored](https://github.com/PurpleDoubleD/locally-uncensored) - Docker なしのローカル工作室。会話、画像、動画、coding agent が同居する。どのプロセスが鍵を読めるか先に分ける。
-- [NVAI-open](https://github.com/Mantux775/NVAI-open) - 画像、音声つき動画、声、3D のローカル工作室。審査ラベルはプロジェクト側の判断。重みカードは別に読む。
+- [ComfyUI](https://github.com/Comfy-Org/ComfyUI) - ノード式の拡散バックエンド。このリストの既定エンジン。GPL-3.0。 ![GitHub Repo stars](https://img.shields.io/github/stars/Comfy-Org/ComfyUI?style=social)
+- [ComfyUI Manager](https://github.com/Comfy-Org/ComfyUI-Manager) - カスタムノードの導入、無効化、更新。 ![GitHub Repo stars](https://img.shields.io/github/stars/Comfy-Org/ComfyUI-Manager?style=social)
+- [Comfy Desktop](https://github.com/Comfy-Org/Comfy-Desktop) - 公式デスクトップ。古い `Comfy-Org/desktop` はアーカイブ済み。 ![GitHub Repo stars](https://img.shields.io/github/stars/Comfy-Org/Comfy-Desktop?style=social)
+- [Workflow templates](https://github.com/Comfy-Org/workflow_templates) - 公式テンプレート。Wan 2.2 のテキスト、画像、最初と最後のフレームを含む。 ![GitHub Repo stars](https://img.shields.io/github/stars/Comfy-Org/workflow_templates?style=social)
+- [Forge](https://github.com/lllyasviel/stable-diffusion-webui-forge) - SDXL 系を素早く出す WebUI として今も使える。 ![GitHub Repo stars](https://img.shields.io/github/stars/lllyasviel/stable-diffusion-webui-forge?style=social)
+- [SD.Next](https://github.com/vladmandic/sdnext) - 画像と動画をまとめた別の WebUI。 ![GitHub Repo stars](https://img.shields.io/github/stars/vladmandic/sdnext?style=social)
+- [InvokeAI](https://github.com/invoke-ai/InvokeAI) - 制作者向けのローカル作業場。Apache-2.0。 ![GitHub Repo stars](https://img.shields.io/github/stars/invoke-ai/InvokeAI?style=social)
+- [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp) - 純粋な C/C++ 推論。SD、Flux、Wan、Qwen-Image、Z-Image。低 VRAM や、Python 一式を避けたいとき。 ![GitHub Repo stars](https://img.shields.io/github/stars/leejet/stable-diffusion.cpp?style=social)
+- [FramePack](https://github.com/lllyasviel/FramePack) - 長い動画を分割し、一般向け GPU で回す方法。 ![GitHub Repo stars](https://img.shields.io/github/stars/lllyasviel/FramePack?style=social)
+- [Locally Uncensored](https://github.com/PurpleDoubleD/locally-uncensored) - Docker なしのローカル工作室。会話、画像、動画、coding agent が同居する。どのプロセスが鍵を読めるか先に分ける。 ![GitHub Repo stars](https://img.shields.io/github/stars/PurpleDoubleD/locally-uncensored?style=social)
+- [NVAI-open](https://github.com/Mantux775/NVAI-open) - 画像、音声つき動画、声、3D のローカル工作室。審査ラベルはプロジェクト側の判断。重みカードは別に読む。 ![GitHub Repo stars](https://img.shields.io/github/stars/Mantux775/NVAI-open?style=social)
 
 ## Image bases
 
@@ -98,49 +108,49 @@ Wan 2.2 の 14B 画像から動画は、通常 high-noise と low-noise を対�
 - [NoobAI-XL 1.1](https://huggingface.co/Laxhar/noobai-XL-1.1) - 二次元 SDXL 系。Hugging Face では Not-For-All-Audiences。カードを読む。商用できると思い込まない。
 - [Chroma1-HD](https://huggingface.co/lodestones/Chroma1-HD) - FLUX.1-schnell ベースの 8.9B テキストから画像。Apache-2.0。カードは安全フィルタへの整列がないと書く。ComfyUI ワークフロー付き。
 - [Chroma1-Flash](https://huggingface.co/lodestones/Chroma1-Flash) - 同じ系列の高速 CFG 版。
-- [Chroma の学習コード](https://github.com/lodestone-rock/flow) - 作者のコード置き場。
-- [Qwen-Image](https://github.com/QwenLM/Qwen-Image) - 通義の画像底。文字描画と画像編集が強い。成人向けの挙動は LoRA と重みの版次第で、このリポジトリ自体の性質ではない。
-- [Z-Image](https://github.com/Tongyi-MAI/Z-Image) - 通義の効率的な画像モデル。LoRA は Qwen-Image とも SDXL とも共通しない。
-- [FLUX.1](https://github.com/black-forest-labs/flux) - Black Forest Labs の公式推論。変種ごとにライセンスが違う。dev は非商用、schnell は Apache-2.0 であることが多い。重みカードを見る。
+- [Chroma の学習コード](https://github.com/lodestone-rock/flow) - 作者のコード置き場。 ![GitHub Repo stars](https://img.shields.io/github/stars/lodestone-rock/flow?style=social)
+- [Qwen-Image](https://github.com/QwenLM/Qwen-Image) - 通義の画像底。文字描画と画像編集が強い。成人向けの挙動は LoRA と重みの版次第で、このリポジトリ自体の性質ではない。 ![GitHub Repo stars](https://img.shields.io/github/stars/QwenLM/Qwen-Image?style=social)
+- [Z-Image](https://github.com/Tongyi-MAI/Z-Image) - 通義の効率的な画像モデル。LoRA は Qwen-Image とも SDXL とも共通しない。 ![GitHub Repo stars](https://img.shields.io/github/stars/Tongyi-MAI/Z-Image?style=social)
+- [FLUX.1](https://github.com/black-forest-labs/flux) - Black Forest Labs の公式推論。変種ごとにライセンスが違う。dev は非商用、schnell は Apache-2.0 であることが多い。重みカードを見る。 ![GitHub Repo stars](https://img.shields.io/github/stars/black-forest-labs/flux?style=social)
 - [Pony、Illustrious、NoobAI のコミュニティ微調整](https://civitai.com/search/models?query=illustrious) - 二次元の成人 LoRA は Civitai にある。単一の GitHub リポジトリではない。検索後に底のタグを確認する。
 
 ## Video bases
 
-- [Wan 2.2](https://github.com/Wan-Video/Wan2.2) - 最初に学ぶべきオープンな動画系統。Comfy 公式は Apache-2.0、商用可、ライセンス表示の保持と書く。
+- [Wan 2.2](https://github.com/Wan-Video/Wan2.2) - 最初に学ぶべきオープンな動画系統。Comfy 公式は Apache-2.0、商用可、ライセンス表示の保持と書く。 ![GitHub Repo stars](https://img.shields.io/github/stars/Wan-Video/Wan2.2?style=social)
 - [Wan 2.2 ComfyUI ガイド](https://docs.comfy.org/tutorials/video/wan/wan2_2) - テキスト、画像、最初と最後のフレーム。5B と 14B をどのフォルダに置くか。
 - [Comfy-Org/Wan-2.2](https://huggingface.co/Comfy-Org/Wan-2.2) - 公式が ComfyUI 用に詰め直した重み。
 - [Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B) - テキストと画像を兼ねる 5B。公式は 8GB と offload と書く。
 - [Wan2.2-I2V-A14B](https://huggingface.co/Wan-AI/Wan2.2-I2V-A14B) - 14B の画像から動画。高ノイズと低ノイズの二つのエキスパート。
 - [Wan2.2-T2V-A14B](https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B) - 14B のテキストから動画。
-- [ComfyUI-WanVideoWrapper](https://github.com/kijai/ComfyUI-WanVideoWrapper) - 実際によく使われる Wan ノード。LoRA とサンプラの選択肢がネイティブより多い。
+- [ComfyUI-WanVideoWrapper](https://github.com/kijai/ComfyUI-WanVideoWrapper) - 実際によく使われる Wan ノード。LoRA とサンプラの選択肢がネイティブより多い。 ![GitHub Repo stars](https://img.shields.io/github/stars/kijai/ComfyUI-WanVideoWrapper?style=social)
 - [Kijai/WanVideo_comfy](https://huggingface.co/Kijai/WanVideo_comfy) - 上のノード向けの Comfy 形式の重みと LoRA。
 - [Wan2.2-Lightning](https://huggingface.co/lightx2v/Wan2.2-Lightning) - 4 ステップの加速 LoRA。ステップ数を変える。遅いワークフローを流用しない。
 - [Wan2.2 I2V General NSFW LoRA](https://huggingface.co/lopi999/Wan2.2-I2V_General-NSFW-LoRA) - ダウンロードの多い汎用の成人向け画像から動画 LoRA。Not-For-All-Audiences。動きのアダプタであり、新しい底ではない。
-- [LTX-2](https://github.com/Lightricks/LTX-2) - 絵と音を一つのモデルで出す公式推論と LoRA 学習。
+- [LTX-2](https://github.com/Lightricks/LTX-2) - 絵と音を一つのモデルで出す公式推論と LoRA 学習。 ![GitHub Repo stars](https://img.shields.io/github/stars/Lightricks/LTX-2?style=social)
 - [LTX-2 の重み](https://huggingface.co/Lightricks/LTX-2) - フル、蒸留、空間・時間のアップスケーラ。コードの LICENSE は Apache-2.0。重みには別の直接利用条件がある。
 - [LTX-2.3 の重み](https://huggingface.co/Lightricks/LTX-2.3) - 新しい重み。カードが更新版を名指ししたら、古い解説よりカードを優先する。
-- [ComfyUI-LTXVideo](https://github.com/Lightricks/ComfyUI-LTXVideo) - LTX の ComfyUI 対応。
-- [Awesome LTX-2](https://github.com/wildminder/awesome-ltx2) - LTX-2 のモデル、エンコーダ、ワークフロー、LoRA だけのリスト。
+- [ComfyUI-LTXVideo](https://github.com/Lightricks/ComfyUI-LTXVideo) - LTX の ComfyUI 対応。 ![GitHub Repo stars](https://img.shields.io/github/stars/Lightricks/ComfyUI-LTXVideo?style=social)
+- [Awesome LTX-2](https://github.com/wildminder/awesome-ltx2) - LTX-2 のモデル、エンコーダ、ワークフロー、LoRA だけのリスト。 ![GitHub Repo stars](https://img.shields.io/github/stars/wildminder/awesome-ltx2?style=social)
 - [LTX2.3 DMD LoRA](https://huggingface.co/TenStrip/LTX2.3_DMD_Lora) - LTX 2.3 のステップを減らす蒸留 LoRA。成人コンテンツのモデルではない。
-- [10S Comfy nodes](https://github.com/TenStrip/10S-Comfy-nodes) - その LoRA 作者の Comfy ノード。
-- [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) - テンセントのオープンな動画フレームワーク。ライセンスは単なる Apache ではない。リポジトリを読む。
-- [HunyuanVideo 1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) - 軽い後継。
-- [ComfyUI-HunyuanVideoWrapper](https://github.com/kijai/ComfyUI-HunyuanVideoWrapper) - Hunyuan の Comfy ノード。
-- [CogVideo](https://github.com/zai-org/CogVideo) - 智譜のテキスト・画像から動画。Apache-2.0 なのはこのコード。チェックポイントはカードを見る。
-- [ComfyUI-FramePackWrapper](https://github.com/kijai/ComfyUI-FramePackWrapper) - ComfyUI の中の FramePack。
+- [10S Comfy nodes](https://github.com/TenStrip/10S-Comfy-nodes) - その LoRA 作者の Comfy ノード。 ![GitHub Repo stars](https://img.shields.io/github/stars/TenStrip/10S-Comfy-nodes?style=social)
+- [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) - テンセントのオープンな動画フレームワーク。ライセンスは単なる Apache ではない。リポジトリを読む。 ![GitHub Repo stars](https://img.shields.io/github/stars/Tencent-Hunyuan/HunyuanVideo?style=social)
+- [HunyuanVideo 1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) - 軽い後継。 ![GitHub Repo stars](https://img.shields.io/github/stars/Tencent-Hunyuan/HunyuanVideo-1.5?style=social)
+- [ComfyUI-HunyuanVideoWrapper](https://github.com/kijai/ComfyUI-HunyuanVideoWrapper) - Hunyuan の Comfy ノード。 ![GitHub Repo stars](https://img.shields.io/github/stars/kijai/ComfyUI-HunyuanVideoWrapper?style=social)
+- [CogVideo](https://github.com/zai-org/CogVideo) - 智譜のテキスト・画像から動画。Apache-2.0 なのはこのコード。チェックポイントはカードを見る。 ![GitHub Repo stars](https://img.shields.io/github/stars/zai-org/CogVideo?style=social)
+- [ComfyUI-FramePackWrapper](https://github.com/kijai/ComfyUI-FramePackWrapper) - ComfyUI の中の FramePack。 ![GitHub Repo stars](https://img.shields.io/github/stars/kijai/ComfyUI-FramePackWrapper?style=social)
 
 ## LoRA practice
 
 - LoRA は学習した底と版にだけ効く。ファイル名に底が無いなら入れない。
 - 加速、スタイル、キャラの LoRA は分けて積む。加速 LoRA は一度に一つ。ステップ数と CFG はそのカードに従う。
 - 二次元キャラのファイルには権利のあるキャラが多い。ダウンロードできても、ゲーム販売や商品化の許可にはならない。
-- [ComfyUI Lora Manager](https://github.com/willmiao/ComfyUI-Lora-Manager) - ComfyUI 内で LoRA を見て、分類し、落とし、レシピをワークフローへ戻す。
-- [rgthree-comfy](https://github.com/rgthree/rgthree-comfy) - Power Lora Loader のようなスタックノードの定番。
-- [Realtime LoRA](https://github.com/shootthesound/comfyUI-Realtime-Lora) - ComfyUI の中で学習して保存。対応系統に Z-Image、Flux、SDXL、Wan 2.2。
-- [Seventh Moon LoRA Studio](https://github.com/marcmalade/SeventhMoon-LoRA-Studio) - 一つのノードでスタック全体。Civitai の例示プロンプトと、NSFW 表示の別ロック。
-- [WD14 Tagger](https://github.com/pythongosssss/ComfyUI-WD14-Tagger) - 画像から booru タグを抜く。二次元 LoRA のデータセット用。
-- [JoyCaption](https://github.com/fpgaminer/joycaption) - 拡散モデルの学習用キャプション。作者はオープンで無審査と位置づける。
-- [Dataset Workstation](https://github.com/Pipe5linger/ComfyUI-Dataset-Workstation) - キャラ LoRA のポーズ行列、選別、キュレーション。公開リポジトリの既定は一般向け。
+- [ComfyUI Lora Manager](https://github.com/willmiao/ComfyUI-Lora-Manager) - ComfyUI 内で LoRA を見て、分類し、落とし、レシピをワークフローへ戻す。 ![GitHub Repo stars](https://img.shields.io/github/stars/willmiao/ComfyUI-Lora-Manager?style=social)
+- [rgthree-comfy](https://github.com/rgthree/rgthree-comfy) - Power Lora Loader のようなスタックノードの定番。 ![GitHub Repo stars](https://img.shields.io/github/stars/rgthree/rgthree-comfy?style=social)
+- [Realtime LoRA](https://github.com/shootthesound/comfyUI-Realtime-Lora) - ComfyUI の中で学習して保存。対応系統に Z-Image、Flux、SDXL、Wan 2.2。 ![GitHub Repo stars](https://img.shields.io/github/stars/shootthesound/comfyUI-Realtime-Lora?style=social)
+- [Seventh Moon LoRA Studio](https://github.com/marcmalade/SeventhMoon-LoRA-Studio) - 一つのノードでスタック全体。Civitai の例示プロンプトと、NSFW 表示の別ロック。 ![GitHub Repo stars](https://img.shields.io/github/stars/marcmalade/SeventhMoon-LoRA-Studio?style=social)
+- [WD14 Tagger](https://github.com/pythongosssss/ComfyUI-WD14-Tagger) - 画像から booru タグを抜く。二次元 LoRA のデータセット用。 ![GitHub Repo stars](https://img.shields.io/github/stars/pythongosssss/ComfyUI-WD14-Tagger?style=social)
+- [JoyCaption](https://github.com/fpgaminer/joycaption) - 拡散モデルの学習用キャプション。作者はオープンで無審査と位置づける。 ![GitHub Repo stars](https://img.shields.io/github/stars/fpgaminer/joycaption?style=social)
+- [Dataset Workstation](https://github.com/Pipe5linger/ComfyUI-Dataset-Workstation) - キャラ LoRA のポーズ行列、選別、キュレーション。公開リポジトリの既定は一般向け。 ![GitHub Repo stars](https://img.shields.io/github/stars/Pipe5linger/ComfyUI-Dataset-Workstation?style=social)
 - [Dataset Workstation の成人パック](https://civitai.red/models/3075130) - 同じプロジェクトの 18+ データ。意図的に GitHub の外。展開後に `ZIT_ENABLE_ADULT_PACK=1`。
 
 ## Production stacks
@@ -161,49 +171,49 @@ Lilim Works の 2026-12-20 の量産判断は、明示コマは Hoseki Anima（�
 
 ## Training
 
-- [AI Toolkit](https://github.com/ostris/ai-toolkit) - 拡散モデルの微調整。新しい底はここに先に出ることが多い。
-- [OneTrainer](https://github.com/Nerogar/OneTrainer) - 一通りの学習 UI。検証損失を見て過学習を掴みたいとき。
-- [kohya_ss GUI](https://github.com/bmaltais/kohya_ss) - SDXL 世代で馴染みのグラフィカル学習器。
-- [sd-scripts](https://github.com/kohya-ss/sd-scripts) - その GUI の下にある学習スクリプト。
-- [musubi-tuner](https://github.com/kohya-ss/musubi-tuner) - 動画 LoRA。実務では Wan を学び、新しい画像系統もカバーする。
-- [diffusion-pipe](https://github.com/tdrussell/diffusion-pipe) - pipeline parallel で拡散を学習。複数 GPU で意味が出る。
-- [SimpleTuner](https://github.com/bghira/SimpleTuner) - 画像、動画、音声の拡散向け汎用微調整。
-- [kohya-trainer](https://github.com/Linaqruf/kohya-trainer) - Colab で LoRA を一発学習。作者は今、Illustrious、NoobAI、Anima、MOSS-Image を対象と書く。
+- [AI Toolkit](https://github.com/ostris/ai-toolkit) - 拡散モデルの微調整。新しい底はここに先に出ることが多い。 ![GitHub Repo stars](https://img.shields.io/github/stars/ostris/ai-toolkit?style=social)
+- [OneTrainer](https://github.com/Nerogar/OneTrainer) - 一通りの学習 UI。検証損失を見て過学習を掴みたいとき。 ![GitHub Repo stars](https://img.shields.io/github/stars/Nerogar/OneTrainer?style=social)
+- [kohya_ss GUI](https://github.com/bmaltais/kohya_ss) - SDXL 世代で馴染みのグラフィカル学習器。 ![GitHub Repo stars](https://img.shields.io/github/stars/bmaltais/kohya_ss?style=social)
+- [sd-scripts](https://github.com/kohya-ss/sd-scripts) - その GUI の下にある学習スクリプト。 ![GitHub Repo stars](https://img.shields.io/github/stars/kohya-ss/sd-scripts?style=social)
+- [musubi-tuner](https://github.com/kohya-ss/musubi-tuner) - 動画 LoRA。実務では Wan を学び、新しい画像系統もカバーする。 ![GitHub Repo stars](https://img.shields.io/github/stars/kohya-ss/musubi-tuner?style=social)
+- [diffusion-pipe](https://github.com/tdrussell/diffusion-pipe) - pipeline parallel で拡散を学習。複数 GPU で意味が出る。 ![GitHub Repo stars](https://img.shields.io/github/stars/tdrussell/diffusion-pipe?style=social)
+- [SimpleTuner](https://github.com/bghira/SimpleTuner) - 画像、動画、音声の拡散向け汎用微調整。 ![GitHub Repo stars](https://img.shields.io/github/stars/bghira/SimpleTuner?style=social)
+- [kohya-trainer](https://github.com/Linaqruf/kohya-trainer) - Colab で LoRA を一発学習。作者は今、Illustrious、NoobAI、Anima、MOSS-Image を対象と書く。 ![GitHub Repo stars](https://img.shields.io/github/stars/Linaqruf/kohya-trainer?style=social)
 
 ## ComfyUI nodes
 
 これらは成人モデルではない。無いと上のワークフローが動かない。
 
-- [ComfyUI-GGUF](https://github.com/city96/ComfyUI-GGUF) - GGUF 量子化。14B の動画モデルが小さいカードに入る理由。
-- [Nunchaku](https://github.com/nunchux-ai/nunchaku) - 4-bit の拡散推論。ICLR 2025 spotlight。
-- [ComfyUI-nunchaku](https://github.com/nunchux-ai/ComfyUI-nunchaku) - Nunchaku の ComfyUI プラグイン。
-- [Video Helper Suite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) - 動画の読み込み、結合、書き出し。
-- [Frame Interpolation](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) - フレーム補間。長さが足りないときに使う。モデル自身の動きのふりをさせない。
-- [Impact Pack](https://github.com/ltdrdata/ComfyUI-Impact-Pack) - 検出、部分再描画、拡大。顔と手は全体を引き直すよりここで直す。
-- [IPAdapter Plus](https://github.com/cubiq/ComfyUI_IPAdapter_plus) - 参照画像でキャラを保つ。対象は旧来の SDXL / SD1.5。Qwen や Wan はその系統の参照方法に替える。
-- [LayerDiffuse](https://github.com/huchenlei/ComfyUI-layerdiffuse) - 透明レイヤー。ゲーム素材と立ち絵。
-- [ComfyUI-Qlip](https://github.com/TheStageAI/ComfyUI-Qlip) - 量子化と推論の加速ノード。
+- [ComfyUI-GGUF](https://github.com/city96/ComfyUI-GGUF) - GGUF 量子化。14B の動画モデルが小さいカードに入る理由。 ![GitHub Repo stars](https://img.shields.io/github/stars/city96/ComfyUI-GGUF?style=social)
+- [Nunchaku](https://github.com/nunchux-ai/nunchaku) - 4-bit の拡散推論。ICLR 2025 spotlight。 ![GitHub Repo stars](https://img.shields.io/github/stars/nunchux-ai/nunchaku?style=social)
+- [ComfyUI-nunchaku](https://github.com/nunchux-ai/ComfyUI-nunchaku) - Nunchaku の ComfyUI プラグイン。 ![GitHub Repo stars](https://img.shields.io/github/stars/nunchux-ai/ComfyUI-nunchaku?style=social)
+- [Video Helper Suite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) - 動画の読み込み、結合、書き出し。 ![GitHub Repo stars](https://img.shields.io/github/stars/Kosinkadink/ComfyUI-VideoHelperSuite?style=social)
+- [Frame Interpolation](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) - フレーム補間。長さが足りないときに使う。モデル自身の動きのふりをさせない。 ![GitHub Repo stars](https://img.shields.io/github/stars/Fannovel16/ComfyUI-Frame-Interpolation?style=social)
+- [Impact Pack](https://github.com/ltdrdata/ComfyUI-Impact-Pack) - 検出、部分再描画、拡大。顔と手は全体を引き直すよりここで直す。 ![GitHub Repo stars](https://img.shields.io/github/stars/ltdrdata/ComfyUI-Impact-Pack?style=social)
+- [IPAdapter Plus](https://github.com/cubiq/ComfyUI_IPAdapter_plus) - 参照画像でキャラを保つ。対象は旧来の SDXL / SD1.5。Qwen や Wan はその系統の参照方法に替える。 ![GitHub Repo stars](https://img.shields.io/github/stars/cubiq/ComfyUI_IPAdapter_plus?style=social)
+- [LayerDiffuse](https://github.com/huchenlei/ComfyUI-layerdiffuse) - 透明レイヤー。ゲーム素材と立ち絵。 ![GitHub Repo stars](https://img.shields.io/github/stars/huchenlei/ComfyUI-layerdiffuse?style=social)
+- [ComfyUI-Qlip](https://github.com/TheStageAI/ComfyUI-Qlip) - 量子化と推論の加速ノード。 ![GitHub Repo stars](https://img.shields.io/github/stars/TheStageAI/ComfyUI-Qlip?style=social)
 
 ## Agents
 
 狙いは、Agent に自分の ComfyUI を呼ばせること。ノード一覧を全部コンテキストへ入れない。
 
-- [comfy-mcp](https://github.com/Comfy-Org/comfy-mcp) - 公式のローカル MCP。Agent が自分のマシンの ComfyUI を動かす。
-- [comfyui-mcp](https://github.com/artokun/comfyui-mcp) - コミュニティのローカル制御面。サイドバーの Agent が出図、動画、今のグラフ編集ができる。
-- [comfy-recipe-kit](https://github.com/ausboss/comfy-recipe-kit) - ツール面を小さくし、平易な言葉で画像と動画を出す。ツールが少ないほどノード一覧で迷子になりにくい。
-- [ComfyUI Copilot](https://github.com/ATH-MaaS/ComfyUI-Copilot) - グラフ内の補助ノード。ワークフローを直す。
-- [comfyui_LLM_party](https://github.com/heshengtao/comfyui_LLM_party) - LLM、MCP、いくつかのマルチモーダルノードを ComfyUI に入れる。
-- [ComfyUI Skills](https://github.com/HuangYuChuh/ComfyUI_Skills_OpenClaw) - OpenClaw、Hermes、Codex、Claude Code 向けのワークフロー skill。公式 MCP の補完。
-- [konte](https://github.com/shiwano/konte) - coding agent に動画制作の流れを実行させる。
-- [qwen21-nsfw-pose-skill](https://github.com/Arekejoker/qwen21-nsfw-pose-skill) - Qwen-Image 2.1 の成人向けポーズ skill。ポーズ参照つき。重みは別ダウンロード。
-- [Google Colab CLI](https://github.com/googlecolab/google-colab-cli) - Colab runtime の公式 CLI。重い描画をクラウド GPU に出し、ファイルを戻す。
-- [Hugging Face Hub CLI](https://github.com/huggingface/huggingface_hub) - 重みの取得と管理の公式クライアント。
-- [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) - 任意の LLM で Blender を操作。ゲームの 3D 用で、拡散モデルとは別。
-- [LTX Director](https://github.com/WhatDreamsCost/WhatDreamsCost-ComfyUI) - ComfyUI の LTX タイムライン。画像から動画、テキストから動画、最初と最後のフレーム、音声。2026 年の r/comfyui 高得点スレッドがここを指す。
-- [FreeField](https://github.com/neuregex/freefield) - オープン重みだけで、ComfyUI 上に Higgsfield 型の画像・動画・音声アプリを組む。MIT。替えるのは界面で、審査方針ではない。出来は読み込んだ重み次第。
-- [ComfyUI-freefield](https://github.com/neuregex/ComfyUI-freefield) - 同じ作者の ComfyUI ノード。説明文がない。FreeField の付属として扱い、単体の教材にしない。
-- [Open Higgsfield skills](https://github.com/mojomast/open-higgsfield-skills) - オープン重みの動画を Agent にやらせる skill。LTX、Flux Klein、Qwen、Wan。
-- [RS MultiCharacter Sampler](https://github.com/raspie10032/ComfyUI_RS_MultiCharacter_Sampler) - 複数キャラ LoRA を一枚の中で分けてサンプルし、混色を減らす。Civitai の 2026-12-19 の実測（Anima）と一緒に読む。
+- [comfy-mcp](https://github.com/Comfy-Org/comfy-mcp) - 公式のローカル MCP。Agent が自分のマシンの ComfyUI を動かす。 ![GitHub Repo stars](https://img.shields.io/github/stars/Comfy-Org/comfy-mcp?style=social)
+- [comfyui-mcp](https://github.com/artokun/comfyui-mcp) - コミュニティのローカル制御面。サイドバーの Agent が出図、動画、今のグラフ編集ができる。 ![GitHub Repo stars](https://img.shields.io/github/stars/artokun/comfyui-mcp?style=social)
+- [comfy-recipe-kit](https://github.com/ausboss/comfy-recipe-kit) - ツール面を小さくし、平易な言葉で画像と動画を出す。ツールが少ないほどノード一覧で迷子になりにくい。 ![GitHub Repo stars](https://img.shields.io/github/stars/ausboss/comfy-recipe-kit?style=social)
+- [ComfyUI Copilot](https://github.com/ATH-MaaS/ComfyUI-Copilot) - グラフ内の補助ノード。ワークフローを直す。 ![GitHub Repo stars](https://img.shields.io/github/stars/ATH-MaaS/ComfyUI-Copilot?style=social)
+- [comfyui_LLM_party](https://github.com/heshengtao/comfyui_LLM_party) - LLM、MCP、いくつかのマルチモーダルノードを ComfyUI に入れる。 ![GitHub Repo stars](https://img.shields.io/github/stars/heshengtao/comfyui_LLM_party?style=social)
+- [ComfyUI Skills](https://github.com/HuangYuChuh/ComfyUI_Skills_OpenClaw) - OpenClaw、Hermes、Codex、Claude Code 向けのワークフロー skill。公式 MCP の補完。 ![GitHub Repo stars](https://img.shields.io/github/stars/HuangYuChuh/ComfyUI_Skills_OpenClaw?style=social)
+- [konte](https://github.com/shiwano/konte) - coding agent に動画制作の流れを実行させる。 ![GitHub Repo stars](https://img.shields.io/github/stars/shiwano/konte?style=social)
+- [qwen21-nsfw-pose-skill](https://github.com/Arekejoker/qwen21-nsfw-pose-skill) - Qwen-Image 2.1 の成人向けポーズ skill。ポーズ参照つき。重みは別ダウンロード。 ![GitHub Repo stars](https://img.shields.io/github/stars/Arekejoker/qwen21-nsfw-pose-skill?style=social)
+- [Google Colab CLI](https://github.com/googlecolab/google-colab-cli) - Colab runtime の公式 CLI。重い描画をクラウド GPU に出し、ファイルを戻す。 ![GitHub Repo stars](https://img.shields.io/github/stars/googlecolab/google-colab-cli?style=social)
+- [Hugging Face Hub CLI](https://github.com/huggingface/huggingface_hub) - 重みの取得と管理の公式クライアント。 ![GitHub Repo stars](https://img.shields.io/github/stars/huggingface/huggingface_hub?style=social)
+- [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) - 任意の LLM で Blender を操作。ゲームの 3D 用で、拡散モデルとは別。 ![GitHub Repo stars](https://img.shields.io/github/stars/ahujasid/mcp-for-blender?style=social)
+- [LTX Director](https://github.com/WhatDreamsCost/WhatDreamsCost-ComfyUI) - ComfyUI の LTX タイムライン。画像から動画、テキストから動画、最初と最後のフレーム、音声。2026 年の r/comfyui 高得点スレッドがここを指す。 ![GitHub Repo stars](https://img.shields.io/github/stars/WhatDreamsCost/WhatDreamsCost-ComfyUI?style=social)
+- [FreeField](https://github.com/neuregex/freefield) - オープン重みだけで、ComfyUI 上に Higgsfield 型の画像・動画・音声アプリを組む。MIT。替えるのは界面で、審査方針ではない。出来は読み込んだ重み次第。 ![GitHub Repo stars](https://img.shields.io/github/stars/neuregex/freefield?style=social)
+- [ComfyUI-freefield](https://github.com/neuregex/ComfyUI-freefield) - 同じ作者の ComfyUI ノード。説明文がない。FreeField の付属として扱い、単体の教材にしない。 ![GitHub Repo stars](https://img.shields.io/github/stars/neuregex/ComfyUI-freefield?style=social)
+- [Open Higgsfield skills](https://github.com/mojomast/open-higgsfield-skills) - オープン重みの動画を Agent にやらせる skill。LTX、Flux Klein、Qwen、Wan。 ![GitHub Repo stars](https://img.shields.io/github/stars/mojomast/open-higgsfield-skills?style=social)
+- [RS MultiCharacter Sampler](https://github.com/raspie10032/ComfyUI_RS_MultiCharacter_Sampler) - 複数キャラ LoRA を一枚の中で分けてサンプルし、混色を減らす。Civitai の 2026-12-19 の実測（Anima）と一緒に読む。 ![GitHub Repo stars](https://img.shields.io/github/stars/raspie10032/ComfyUI_RS_MultiCharacter_Sampler?style=social)
 
 ## Hosted studios
 
@@ -211,7 +221,7 @@ Lilim Works の 2026-12-20 の量産判断は、明示コマは Hoseki Anima（�
 
 - [Higgsfield](https://higgsfield.ai/) - ホストされた動画・画像スタジオ。Kling、Seedance、Genjutsu のモーショントランスファーを含む。プラットフォームとモデルの両方のフィルタを通る。「課金すれば審査が切れる」とは前提にしない。
 - [Higgsfield API](https://docs.higgsfield.ai/) - 同じ非同期 API。鍵は `HF_API_KEY_ID` と `HF_API_KEY_SECRET`。ワークフローファイルに書かない。
-- [ComfyUI-Higgsfield](https://github.com/jutsuhq/ComfyUI-Higgsfield) - 自分の Higgsfield 鍵で Seedance、Kling、Genjutsu を ComfyUI から呼び、実行前に価格を出す。小さい接続ノードであり、無審査の Wan ではない。
+- [ComfyUI-Higgsfield](https://github.com/jutsuhq/ComfyUI-Higgsfield) - 自分の Higgsfield 鍵で Seedance、Kling、Genjutsu を ComfyUI から呼び、実行前に価格を出す。小さい接続ノードであり、無審査の Wan ではない。 ![GitHub Repo stars](https://img.shields.io/github/stars/jutsuhq/ComfyUI-Higgsfield?style=social)
 
 手元で成人向け動画を作るなら [Video bases](#video-bases) の Wan 2.2 に戻る。Higgsfield は普通のカメラワークと、ホストされたモデルが要るカットに残す。
 
@@ -219,12 +229,12 @@ Lilim Works の 2026-12-20 の量産判断は、明示コマは Hoseki Anima（�
 
 会話と作画は二本の管。テキストモデルの拒否を外しても絵は良くならず、別の振る舞いの偏りがつくことが多い。
 
-- [SillyTavern](https://github.com/SillyTavern/SillyTavern) - ローカルのキャラカードと会話フロント。AGPL-3.0。
-- [koboldcpp](https://github.com/LostRuins/koboldcpp) - 単一ファイルで GGUF。SillyTavern のバックエンド。
-- [Oathburn](https://github.com/Oathbreaker-AI/oathburn) - Heretic の保守フォーク。拒否を外した重みを作る。元の Heretic は 2026-11-28 にアーカイブされた。
-- [OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS) - 別の abliteration ツール。
-- [Uncensored AI Atlas](https://github.com/codejunkie99/uncensored-ai-atlas) - 拒否を外した言語モデルを系統別に並べ、ツールと論文も付ける。名前を探す目次。各重みは自分で確認する。
-- [Awesome Uncensored AI Models](https://github.com/Anil-matcha/awesome-uncensored-ai-models) - 言語、画像、動画の低フィルタ索引。各系統は「まだ検証が要る」と印がある。
+- [SillyTavern](https://github.com/SillyTavern/SillyTavern) - ローカルのキャラカードと会話フロント。AGPL-3.0。 ![GitHub Repo stars](https://img.shields.io/github/stars/SillyTavern/SillyTavern?style=social)
+- [koboldcpp](https://github.com/LostRuins/koboldcpp) - 単一ファイルで GGUF。SillyTavern のバックエンド。 ![GitHub Repo stars](https://img.shields.io/github/stars/LostRuins/koboldcpp?style=social)
+- [Oathburn](https://github.com/Oathbreaker-AI/oathburn) - Heretic の保守フォーク。拒否を外した重みを作る。元の Heretic は 2026-11-28 にアーカイブされた。 ![GitHub Repo stars](https://img.shields.io/github/stars/Oathbreaker-AI/oathburn?style=social)
+- [OBLITERATUS](https://github.com/elder-plinius/OBLITERATUS) - 別の abliteration ツール。 ![GitHub Repo stars](https://img.shields.io/github/stars/elder-plinius/OBLITERATUS?style=social)
+- [Uncensored AI Atlas](https://github.com/codejunkie99/uncensored-ai-atlas) - 拒否を外した言語モデルを系統別に並べ、ツールと論文も付ける。名前を探す目次。各重みは自分で確認する。 ![GitHub Repo stars](https://img.shields.io/github/stars/codejunkie99/uncensored-ai-atlas?style=social)
+- [Awesome Uncensored AI Models](https://github.com/Anil-matcha/awesome-uncensored-ai-models) - 言語、画像、動画の低フィルタ索引。各系統は「まだ検証が要る」と印がある。 ![GitHub Repo stars](https://img.shields.io/github/stars/Anil-matcha/awesome-uncensored-ai-models?style=social)
 
 出所の不明な無審査重みを、ツールを実行でき秘密を読める Agent に入れない。テキストの拒否が減ることと、そのプログラムが `.env` を漏らすかは別の話。
 
@@ -277,17 +287,17 @@ Lilim Works の 2026-12-20 の量産判断は、明示コマは Hoseki Anima（�
 
 ## Related lists
 
-- [Awesome LTX-2](https://github.com/wildminder/awesome-ltx2) - LTX-2 だけ。
-- [Top 100 ComfyUI](https://github.com/liusida/top-100-comfyui) - 星数で自動更新される ComfyUI リポジトリ榜。成人向けの判断はしない。
-- [RTX 5090 24GB の実測](https://github.com/lifeidle/comfyui-5090-24gb-local-image-video-music-uncensored-benchmark) - ノート一台の速度とモデル選択。一台の記録であり、ランキングではない。
-- [Uncensored image-gen wiki](https://github.com/cemini23/uncensored-image-gen-wiki) - ローカルの画像、動画、声、学習ツールの研究ノート。
-- [ComfyUI local guide](https://github.com/JamesLam89/comfyui-local-guide) - 8GB ノート一台のモデルと LoRA 棚卸し。ファイルをどのフォルダに置くかの対照。
+- [Awesome LTX-2](https://github.com/wildminder/awesome-ltx2) - LTX-2 だけ。 ![GitHub Repo stars](https://img.shields.io/github/stars/wildminder/awesome-ltx2?style=social)
+- [Top 100 ComfyUI](https://github.com/liusida/top-100-comfyui) - 星数で自動更新される ComfyUI リポジトリ榜。成人向けの判断はしない。 ![GitHub Repo stars](https://img.shields.io/github/stars/liusida/top-100-comfyui?style=social)
+- [RTX 5090 24GB の実測](https://github.com/lifeidle/comfyui-5090-24gb-local-image-video-music-uncensored-benchmark) - ノート一台の速度とモデル選択。一台の記録であり、ランキングではない。 ![GitHub Repo stars](https://img.shields.io/github/stars/lifeidle/comfyui-5090-24gb-local-image-video-music-uncensored-benchmark?style=social)
+- [Uncensored image-gen wiki](https://github.com/cemini23/uncensored-image-gen-wiki) - ローカルの画像、動画、声、学習ツールの研究ノート。 ![GitHub Repo stars](https://img.shields.io/github/stars/cemini23/uncensored-image-gen-wiki?style=social)
+- [ComfyUI local guide](https://github.com/JamesLam89/comfyui-local-guide) - 8GB ノート一台のモデルと LoRA 棚卸し。ファイルをどのフォルダに置くかの対照。 ![GitHub Repo stars](https://img.shields.io/github/stars/JamesLam89/comfyui-local-guide?style=social)
 
 ## Do not start here
 
-- [Automatic1111 WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) - 歴史上最大の SD WebUI。保守は Forge、SD.Next、ComfyUI に遅れた。古い解説を追うときだけ。
-- [Heretic](https://github.com/p-e-w/heretic) - アーカイブ済み。新しい作業は [Oathburn](https://github.com/Oathbreaker-AI/oathburn)。
-- [Awesome Stable Diffusion models（2022）](https://github.com/IntelligenXia/Awesome_stable_Diffusion_models) - 初期の NSFW リンクリスト。今の底モデルを表さない。
+- [Automatic1111 WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) - 歴史上最大の SD WebUI。保守は Forge、SD.Next、ComfyUI に遅れた。古い解説を追うときだけ。 ![GitHub Repo stars](https://img.shields.io/github/stars/AUTOMATIC1111/stable-diffusion-webui?style=social)
+- [Heretic](https://github.com/p-e-w/heretic) - アーカイブ済み。新しい作業は [Oathburn](https://github.com/Oathbreaker-AI/oathburn)。 ![GitHub Repo stars](https://img.shields.io/github/stars/p-e-w/heretic?style=social)
+- [Awesome Stable Diffusion models（2022）](https://github.com/IntelligenXia/Awesome_stable_Diffusion_models) - 初期の NSFW リンクリスト。今の底モデルを表さない。 ![GitHub Repo stars](https://img.shields.io/github/stars/IntelligenXia/Awesome_stable_Diffusion_models?style=social)
 
 ## Credits
 
@@ -303,7 +313,7 @@ Lilim Works の 2026-12-20 の量産判断は、明示コマは Hoseki Anima（�
 
 ## Footnotes
 
-- `assets/mark.jpg`、`assets/hero.jpg`、`assets/pipeline.jpg` は 2026-12-30 に Higgsfield CLI の `muse_image_2_0`（Muse Image 2.0）で描き直した。Lilim Works の脱 CG 方針に合わせ、墨線、硬いセル、マットな平塗り、視線は原稿。裸体はない。
+- `assets/mark.jpg`、`assets/hero.jpg`、`assets/pipeline.jpg` は 2026-12-31 に、X の同人誌表紙の構図で描き直した。人物は端、残りはタイトルの余白。本文の図解ではない。成人で、裸体はない。
 - 2026-12-30 時点で `https://civitai.red/collections/14138303` は HTTP 403。本文には入れていない。
 - Reddit の題は当日の r/comfyui 年間高得点一覧から取った。点数は変わるので書かない。X のステータス URL は一件ずつ確認していないので入れない。
 - `Comfy-Org/Wan_2.2_ComfyUI_Repackaged` は `Comfy-Org/Wan-2.2` へ転送される。本文は転送後の URL。
